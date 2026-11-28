@@ -316,6 +316,57 @@ X-VONK-DATE:2026-11-28
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Sinterklaas
+DTSTART;TZID=Europe/Brussels:20261204T190000
+DTEND;TZID=Europe/Brussels:20261204T210000
+DTSTAMP:20261128T170018Z
+UID:vonk-5bf2f0b402df8bbf83899eb8@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Hij komt hij komt de lieve goede sint. Kom de avond voor de si
+ nt zich op de daken begeeft gezellig naar de scouts en misschien spotten w
+ ij hem wel terwijl hij aan het werk is!\nhttps://scoutstervant.be/wp-conte
+ nt/uploads/2026/11/Red-Elegant-Christmas-Party-Invitation.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/11/Red-Elegant-Christ
+ mas-Party-Invitation.pdf
+X-VONK-DATE:2026-12-04
+X-VONK-SCOPE:gidsen:2026-12
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Avondje rust
+DTSTART;TZID=Europe/Brussels:20261212T190000
+DTEND;TZID=Europe/Brussels:20261212T210000
+DTSTAMP:20261128T170018Z
+UID:vonk-fc6ceb7f99ed0e0469059875@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:De examens zijn kei hard bezig en jullie zijn dag in en dag ui
+ t kei hard aan het strijden om een 100% te halen. Jullie verdienen een avo
+ ndje rust! Dus vanavond doen we gewoon lekker niets\nhttps://scoutstervant
+ .be/wp-content/uploads/2026/11/Red-Elegant-Christmas-Party-Invitation.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/11/Red-Elegant-Christ
+ mas-Party-Invitation.pdf
+X-VONK-DATE:2026-12-12
+X-VONK-SCOPE:gidsen:2026-12
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Kerstfeestje
+DTSTART;TZID=Europe/Brussels:20261218T190000
+DTEND;TZID=Europe/Brussels:20261218T210000
+DTSTAMP:20261128T170018Z
+UID:vonk-7befc7605bb511ff20a12215@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:CHRISTMAS BABYYYY! Mariah Carey is volledig ontdooid en de exa
+ mens zijn klaar dus dat vraagt om een legendarisch kerstfeestje\nhttps://s
+ coutstervant.be/wp-content/uploads/2026/11/Red-Elegant-Christmas-Party-Inv
+ itation.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/11/Red-Elegant-Christ
+ mas-Party-Invitation.pdf
+X-VONK-DATE:2026-12-18
+X-VONK-SCOPE:gidsen:2026-12
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Kerstfeestje
 DTSTART;TZID=Europe/Brussels:20261218T190000
 DTEND;TZID=Europe/Brussels:20261218T210000
@@ -329,6 +380,22 @@ URL:https://scoutstervant.be/wp-content/uploads/2026/10/Jaarvonk-26-27.1.p
  df
 X-VONK-DATE:2026-12-18
 X-VONK-SCOPE:groep:2026-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Middernachtmis
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+DTSTAMP:20261128T170018Z
+UID:vonk-1775f02b38443dd3ef6b69e6@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Op 24 december is het ook zoals altijd middernachtmis en julli
+ e zijn allemaal welkom als jullie willen gaan!\nhttps://scoutstervant.be/w
+ p-content/uploads/2026/11/Red-Elegant-Christmas-Party-Invitation.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/11/Red-Elegant-Christ
+ mas-Party-Invitation.pdf
+X-VONK-DATE:2026-12-24
+X-VONK-SCOPE:gidsen:2026-12
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Scouts - Middernachtmis
