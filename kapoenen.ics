@@ -387,6 +387,66 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Kapoenen - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270110T140000
+DTEND;TZID=Europe/Brussels:20270110T163000
+DTSTAMP:20261216T110015Z
+UID:vonk-b5e0db179656ba6eeceeb1dc@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Janua
+ ri-Kapoenen.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Januari-Kapoe
+ nen.pdf
+X-VONK-DATE:2027-01-10
+X-VONK-SCOPE:kapoenen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kapoenen - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270116T140000
+DTEND;TZID=Europe/Brussels:20270116T163000
+DTSTAMP:20261216T110015Z
+UID:vonk-7a3b38c5b5b0898496920a8e@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Janua
+ ri-Kapoenen.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Januari-Kapoe
+ nen.pdf
+X-VONK-DATE:2027-01-16
+X-VONK-SCOPE:kapoenen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kapoenen - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270124T140000
+DTEND;TZID=Europe/Brussels:20270124T163000
+DTSTAMP:20261216T110015Z
+UID:vonk-3ad33c65e2426a835a8fb6b0@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Janua
+ ri-Kapoenen.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Januari-Kapoe
+ nen.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:kapoenen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kapoenen - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T163000
+DTSTAMP:20261216T110015Z
+UID:vonk-d2f63b946b86e4c3e55f528b@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:De jins voorzien mega leuke vergaderingen\nhttps://scoutsterva
+ nt.be/wp-content/uploads/2026/12/Vonk-Januari-Kapoenen.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Vonk-Januari-Kapoe
+ nen.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:kapoenen:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
