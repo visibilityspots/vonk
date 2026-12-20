@@ -397,6 +397,67 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Kabouters - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270110T140000
+DTEND;TZID=Europe/Brussels:20270110T163000
+DTSTAMP:20261220T170316Z
+UID:vonk-94946631e7ebf0b1f515d540@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Deze maand komen de jins langs en voorzien ze leuke vergaderin
+ gen voor ons\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-kab
+ outer-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabouter-janu
+ ari-2027.pdf
+X-VONK-DATE:2027-01-10
+X-VONK-SCOPE:kabouters:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kabouters - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270116T140000
+DTEND;TZID=Europe/Brussels:20270116T163000
+DTSTAMP:20261220T170316Z
+UID:vonk-10a6d3cf3b74d21c1dd7367c@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabou
+ ter-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabouter-janu
+ ari-2027.pdf
+X-VONK-DATE:2027-01-16
+X-VONK-SCOPE:kabouters:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kabouters - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270124T140000
+DTEND;TZID=Europe/Brussels:20270124T163000
+DTSTAMP:20261220T170316Z
+UID:vonk-77bb9fa879e26a98f2c6d6fd@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabou
+ ter-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabouter-janu
+ ari-2027.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:kabouters:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Kabouters - Jins in takken
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T163000
+DTSTAMP:20261220T170316Z
+UID:vonk-f9df8a72cf08e5b63b1ed407@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabou
+ ter-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-kabouter-janu
+ ari-2027.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:kabouters:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
