@@ -413,6 +413,71 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Kerstboomverbranding
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DTSTAMP:20261220T170251Z
+UID:vonk-9cf89057a44e19a48cac7e51@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:BRAND IN MOKUM ZIE EENS GINDER ZIE EENS GINDER\, BRAND BRAND B
+ RAND BRAND EN DAAR IS GEEN WATER EN DAAR IS GEEN WATER!!!!!!! Het is h o o
+  g s t w a a r s c h i j n l i j k kerstboomverbranding dus joepiee gezell
+ igheid enzo!!!\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-j
+ anuari_gidsen_2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-januari_gidse
+ n_2027.pdf
+X-VONK-DATE:2027-01-09
+X-VONK-SCOPE:gidsen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Spelletjes
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261220T170251Z
+UID:vonk-3135fa6ffb66d3d841561050@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Niet hunger games maar wel lekker spelletjes spelen\nneem maar
+  leuke bordspelen mee als je er hebt\, anders gewoon je compe egeest en go
+ ed humeur!!! (valsspelen=toegelaten)\nhttps://scoutstervant.be/wp-content/
+ uploads/2026/12/vonk-januari_gidsen_2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-januari_gidse
+ n_2027.pdf
+X-VONK-DATE:2027-01-16
+X-VONK-SCOPE:gidsen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Activiteit
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DTSTAMP:20261220T170251Z
+UID:vonk-9ec84700fadc588513fdf0d7@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Zondag 24 Januari\nhttps://scoutstervant.be/wp-content/uploads
+ /2026/12/vonk-januari_gidsen_2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-januari_gidse
+ n_2027.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:gidsen:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Gidsen - Film of sneeuw
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20261220T170251Z
+UID:vonk-e39c59604abb99fc03898760@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:lm of sneeuw\nwie weet wat de jd zal brengen?!?\nhttps://scout
+ stervant.be/wp-content/uploads/2026/12/vonk-januari_gidsen_2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-januari_gidse
+ n_2027.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:gidsen:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
