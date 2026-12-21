@@ -366,6 +366,66 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Verkenners - Alles op wieltjes
+DTSTART;TZID=Europe/Brussels:20270110T140000
+DTEND;TZID=Europe/Brussels:20270110T163000
+DTSTAMP:20261220T230411Z
+UID:vonk-fe5360efa37e1fb0feabbc2f@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners
+ -januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners-januari
+ -2027.pdf
+X-VONK-DATE:2027-01-10
+X-VONK-SCOPE:verkenners:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Verkenners - Strongmen
+DTSTART;TZID=Europe/Brussels:20270116T140000
+DTEND;TZID=Europe/Brussels:20270116T163000
+DTSTAMP:20261220T230411Z
+UID:vonk-4714c7525a0e4f4482d513ec@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners
+ -januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners-januari
+ -2027.pdf
+X-VONK-DATE:2027-01-16
+X-VONK-SCOPE:verkenners:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Verkenners - Verrassing
+DTSTART;TZID=Europe/Brussels:20270124T140000
+DTEND;TZID=Europe/Brussels:20270124T163000
+DTSTAMP:20261220T230411Z
+UID:vonk-e453dfbd545eaf407b3be7b9@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:SURPRISE!\nhttps://scoutstervant.be/wp-content/uploads/2026/12
+ /Verkenners-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners-januari
+ -2027.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:verkenners:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Verkenners - Down hill
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T163000
+DTSTAMP:20261220T230411Z
+UID:vonk-92e14dc9a9bbb1d06c505ba2@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners
+ -januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/Verkenners-januari
+ -2027.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:verkenners:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
