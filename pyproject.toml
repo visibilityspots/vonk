@@ -8,11 +8,11 @@ version = "0.3.3"
 description = "Turn the Scouts en Gidsen Tervant vonk PDFs into approved CalDAV calendar events"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx==0.28.1",
-    "icalendar==7.3.0",
-    "anthropic==2.12.0",
+    "httpx==0.29.0",
+    "icalendar==7.3.3",
+    "anthropic==2.23.0",
     "starlette==1.10.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.56.0",
     "prometheus-client==0.26.0",
     "tzdata==2026.6",
     "jinja2==3.1.6",
@@ -21,7 +21,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest==9.2.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [project.scripts]
