@@ -407,6 +407,70 @@ X-VONK-DATE:2026-12-26
 X-VONK-SCOPE:jeevees:2026-12
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Jeevees - Casinoavond
+DTSTART;TZID=Europe/Brussels:20270109T190000
+DTEND;TZID=Europe/Brussels:20270109T210000
+DTSTAMP:20261223T173115Z
+UID:vonk-1bbb2265c362f5122045115f@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Haal allemaal jullie chique kleren uit de kast\, want we tover
+ en het lokaal om tot een echt casino!\nhttps://scoutstervant.be/wp-content
+ /uploads/2026/12/vonk-jv-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-jv-januari-20
+ 27.pdf
+X-VONK-DATE:2027-01-09
+X-VONK-SCOPE:jeevees:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jeevees - Museumspel
+DTSTART;TZID=Europe/Brussels:20270115T190000
+DTEND;TZID=Europe/Brussels:20270115T210000
+DTSTAMP:20261223T173115Z
+UID:vonk-3ada0b123e94732f10c5c1b1@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Museums spel\nSluiP\, ontwikkel en verken... Durf jij onopgeme
+ rkte alle hoeken van het gebouw te ontdekken?\nhttps://scoutstervant.be/wp
+ -content/uploads/2026/12/vonk-jv-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-jv-januari-20
+ 27.pdf
+X-VONK-DATE:2027-01-15
+X-VONK-SCOPE:jeevees:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jeevees - 1 tegen allen
+DTSTART;TZID=Europe/Brussels:20270124T140000
+DTEND;TZID=Europe/Brussels:20270124T163000
+DTSTAMP:20261223T173115Z
+UID:vonk-2abcc451aa91333710e8b75b@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Eén persoon neemt het op tegen de rest. Kunnen jullie samenwe
+ rken om hem te verslaan?\nhttps://scoutstervant.be/wp-content/uploads/2026
+ /12/vonk-jv-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-jv-januari-20
+ 27.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:jeevees:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jeevees - Sport en spel
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T163000
+DTSTAMP:20261223T173115Z
+UID:vonk-dde3bc72dab2201133aac953@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Trek je sportieve kleren aan\, want we gaan ons helemaal kunne
+ n uitleven met een stevige activiteit!\nhttps://scoutstervant.be/wp-conten
+ t/uploads/2026/12/vonk-jv-januari-2027.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-jv-januari-20
+ 27.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:jeevees:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
