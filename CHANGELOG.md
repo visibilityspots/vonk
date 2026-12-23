@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.4] - 2026-12-23
+### :wrench: Chores
+- [`0e947cb`](https://github.com/visibilityspots/vonk/commit/0e947cb959637ddaf4dada94e5eadf85c20beb33) - **deps**: bump httpx from 0.28.1 to 0.29.0 *(PR [#25](https://github.com/visibilityspots/vonk/pull/25) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`62fc757`](https://github.com/visibilityspots/vonk/commit/62fc757ac7dfc56317233ccc0be619e69bde17d4) - **deps**: bump anthropic from 2.12.0 to 2.14.0 *(PR [#26](https://github.com/visibilityspots/vonk/pull/26) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`dd8aaf5`](https://github.com/visibilityspots/vonk/commit/dd8aaf5732c898d16bae0ffccc1d6f1426a65d90) - **deps**: bump icalendar from 7.3.0 to 7.3.2 *(PR [#22](https://github.com/visibilityspots/vonk/pull/22) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`1650e7a`](https://github.com/visibilityspots/vonk/commit/1650e7a4d7847baee5d129d9dc5f15ce5fe61896) - **deps**: bump anthropic from 2.14.0 to 2.17.0 *(PR [#27](https://github.com/visibilityspots/vonk/pull/27) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`d2f0167`](https://github.com/visibilityspots/vonk/commit/d2f0167c1d6718355ab0be73f38966d1b311b519) - **deps**: bump uvicorn from 0.54.0 to 0.55.0 *(commit by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`ffd0e55`](https://github.com/visibilityspots/vonk/commit/ffd0e55c250391342be97b1421e8a376226f0b16) - **deps**: bump uvicorn from 0.55.0 to 0.56.0 *(PR [#29](https://github.com/visibilityspots/vonk/pull/29) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`5d4b532`](https://github.com/visibilityspots/vonk/commit/5d4b5324077facdde782e407f37d2c7be1385eda) - **deps**: bump icalendar from 7.3.2 to 7.3.3 *(PR [#30](https://github.com/visibilityspots/vonk/pull/30) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`3e07199`](https://github.com/visibilityspots/vonk/commit/3e071992471e97c2872a92731a125abae47b96d3) - **deps-dev**: bump ruff from 0.17.6 to 0.17.7 *(PR [#32](https://github.com/visibilityspots/vonk/pull/32) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`080c2d7`](https://github.com/visibilityspots/vonk/commit/080c2d76e273c7a0925e98e9d88453a56aeb32e3) - **deps**: bump anthropic from 2.17.0 to 2.20.0 *(PR [#31](https://github.com/visibilityspots/vonk/pull/31) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`51020cd`](https://github.com/visibilityspots/vonk/commit/51020cddcc0e5825e67ffca628daf93ff21174a8) - **deps**: bump anthropic from 2.20.0 to 2.23.0 *(PR [#36](https://github.com/visibilityspots/vonk/pull/36) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`919aa40`](https://github.com/visibilityspots/vonk/commit/919aa40049f93b3cb13dae501f0987218c11a82b) - **release**: 0.3.4 *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v0.3.2] - 2026-11-24
 ### :bug: Bug Fixes
 - [`eb85583`](https://github.com/visibilityspots/vonk/commit/eb85583e7f805a0b195c2195d3835403a3e20c21) - **vision**: skip edited waiting posts, count every waiting poster *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -155,3 +170,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.3.0]: https://github.com/visibilityspots/vonk/compare/v0.2.12...v0.3.0
 [v0.3.1]: https://github.com/visibilityspots/vonk/compare/v0.3.0...v0.3.1
 [v0.3.2]: https://github.com/visibilityspots/vonk/compare/v0.3.1...v0.3.2
+[v0.3.4]: https://github.com/visibilityspots/vonk/compare/v0.3.3...v0.3.4
