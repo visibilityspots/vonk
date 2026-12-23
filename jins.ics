@@ -392,6 +392,74 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Jins - Jins in takken
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261223T170023Z
+UID:vonk-29b7539868369039f331ae89@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Jullie mogen deze maand kennis maken met hoe het is om leiding
+  te zijn. Zorg dat jullie telkens goed voorbereid zijn en maak ons trotsss
+ !!\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+X-VONK-DATE:2027-01-10
+X-VONK-SCOPE:jins:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jins - Jins in takken
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261223T170023Z
+UID:vonk-af5f34580c05b85fa4c7bd7b@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Jullie mogen deze maand kennis maken met hoe het is om leiding
+  te zijn. Zorg dat jullie telkens goed voorbereid zijn en maak ons trotsss
+ !!\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+X-VONK-DATE:2027-01-16
+X-VONK-SCOPE:jins:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jins - Jins in takken
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DTSTAMP:20261223T170023Z
+UID:vonk-d37d168ab237757d4ee6ae07@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Jullie mogen deze maand kennis maken met hoe het is om leiding
+  te zijn. Zorg dat jullie telkens goed voorbereid zijn en maak ons trotsss
+ !!\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+X-VONK-DATE:2027-01-24
+X-VONK-SCOPE:jins:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jins - Jins in takken
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20261223T170023Z
+UID:vonk-e33cf7f586463fcc86b20160@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:Jullie mogen deze maand kennis maken met hoe het is om leiding
+  te zijn. Zorg dat jullie telkens goed voorbereid zijn en maak ons trotsss
+ !!\nhttps://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/vonk-Januari-2027-
+ jins.pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:jins:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
