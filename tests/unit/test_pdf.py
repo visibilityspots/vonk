@@ -301,6 +301,28 @@ def test_ocr_reads_sparse_text(monkeypatch):
     assert commands[1][-2:] == ["--psm", "11"]
 
 
+@pytest.mark.parametrize("factor", [1, 4])
+def test_ocr_render_size_does_not_follow_the_page_size(monkeypatch, factor):
+    """A page declared far larger than A4 must not cost more memory (OOM kill 2026-12-23)."""
+    import vonk.pdf
+
+    sizes = []
+    real_run = vonk.pdf._run
+
+    def fake_run(cmd, timeout, package):
+        if cmd[0] == "pdftoppm":
+            real_run(cmd, timeout, package)
+            sizes.extend(vonk.pdf.png_size(png.read_bytes())
+                         for png in Path(cmd[-1]).parent.glob("page-*.png"))  # fmt: skip
+        else:
+            Path(cmd[2] + ".txt").write_text("Dropping", encoding="utf-8")
+
+    monkeypatch.setattr(vonk.pdf, "_run", fake_run)
+    box = b"[0 0 %d %d]" % (612 * factor, 792 * factor)
+    assert ocr(PDF.replace(b"[0 0 612 792]", box)) == "Dropping"
+    assert [max(size) for size in sizes] == [vonk.pdf.OCR_LONG_EDGE]
+
+
 def test_render_pages_gray_asks_pdftoppm_for_greyscale(monkeypatch):
     import vonk.pdf
 

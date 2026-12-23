@@ -22,8 +22,11 @@ MAX_PDF_BYTES = 25 * 1024 * 1024
 DOWNLOAD_TIMEOUT = 60.0
 PDFTOTEXT_TIMEOUT = 60.0
 OCR_TIMEOUT = 120.0
-OCR_DPI = 300
-"""Image-only vonks are low-res JPEG exports; tesseract needs them upscaled to read them."""
+OCR_LONG_EDGE = 3508
+"""Long edge in px of a page rendered for OCR: A4 at 300 dpi. Image-only vonks are low-res
+JPEG exports; tesseract needs them upscaled to read them. A fixed size and not a dpi, because
+the declared page size is not to be trusted: ImageMagick made an A4 poster of 1240x1754 pt,
+which took pdftoppm 304 MB at 300 dpi and 82 MB at this size (2026-12-23)."""
 OCR_LANG = "nld"
 OCR_PSM = "11"
 """Sparse text: posters scatter words over the page instead of writing lines."""
@@ -135,14 +138,14 @@ def _run(cmd: list[str], timeout: float, package: str) -> None:
         raise PdfError(f"{cmd[0]} exited {proc.returncode}: {stderr}")
 
 
-def ocr(data: bytes, *, dpi: int = OCR_DPI, lang: str = OCR_LANG,
+def ocr(data: bytes, *, long_edge: int = OCR_LONG_EDGE, lang: str = OCR_LANG,
         timeout: float = OCR_TIMEOUT) -> str:  # fmt: skip
     """Render every page with ``pdftoppm`` and read it with ``tesseract``; pages split by \\f."""
     with tempfile.TemporaryDirectory(prefix="vonk-ocr-") as tmp:
         src = Path(tmp) / "in.pdf"
         src.write_bytes(data)
-        _run(["pdftoppm", "-r", str(dpi), "-png", str(src), str(Path(tmp) / "page")],
-             timeout, "poppler-utils")  # fmt: skip
+        _run(["pdftoppm", "-scale-to", str(long_edge), "-png", str(src),
+              str(Path(tmp) / "page")], timeout, "poppler-utils")  # fmt: skip
         pages = []
         for png in sorted(Path(tmp).glob("page-*.png")):
             out = png.with_suffix("")
