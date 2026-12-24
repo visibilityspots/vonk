@@ -11,7 +11,7 @@ dependencies = [
     "httpx==0.29.0",
     "icalendar==7.3.3",
     "anthropic==2.23.0",
-    "starlette==1.10.0",
+    "starlette==1.11.2",
     "uvicorn==0.56.0",
     "prometheus-client==0.26.0",
     "tzdata==2026.6",
