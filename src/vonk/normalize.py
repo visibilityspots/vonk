@@ -18,7 +18,7 @@ from urllib.parse import unquote, urlparse
 from zoneinfo import ZoneInfo
 
 from vonk.models import TZ as TZ_NAME
-from vonk.models import Event, ExtractedSpan, Scope, Tak, VonkPost
+from vonk.models import Event, ExtractedSpan, Scope, Tak, VonkPost, plausible_year
 
 TZ = ZoneInfo(TZ_NAME)
 
@@ -144,8 +144,9 @@ def infer_anchor(post: VonkPost, scope: Scope) -> Anchor:
     """Anchor month/year for ``post``.
 
     Jaarvonk (scout-year scope): September of the start year. Otherwise the month from the
-    PDF filename, then the post title; its year from the same text, else the year that puts
-    that month closest to the post date. Without a month in either: the post date.
+    PDF filename, then the post title; its year from the same text when that fits the post
+    date, else the year that puts that month closest to the post date. Without a month in
+    either: the post date.
     """
     if scope.is_scout_year:
         return Anchor(int(scope.period[:4]), 9, "scout_year")
@@ -158,7 +159,7 @@ def infer_anchor(post: VonkPost, scope: Scope) -> Anchor:
         month, year = _month_year_in(text)
         if month is None:
             continue
-        if year is None:
+        if year is None or not plausible_year(year, month, posted):
             year, _, _ = _closest_year(month, posted.year, posted.month, WINDOWS["post_date"])
         return Anchor(year, month, "filename")
     return Anchor(posted.year, posted.month, "post_date")

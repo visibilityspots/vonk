@@ -126,6 +126,10 @@ def test_is_jaarvonk_by_title():
         # August post of a September vonk; December post of a January vonk.
         ("monthly", "Vonk september", "x.pdf", "2026-08-28", "2026-09", 0),
         ("monthly", "Vonk januari", "x.pdf", "2026-12-20", "2027-01", 0),
+        # The leiding forgot to bump the year in the file name.
+        ("monthly", "Vonk Januari", "januari_jogi_2026.pdf", "2026-12-20", "2027-01", 1),
+        # A vonk posted months late keeps the year it names.
+        ("monthly", "Vonk", "vonk-september-2026.pdf", "2026-11-20", "2026-09", 0),
         # A late post of the previous month's vonk stays in that month.
         ("monthly", "Vonk december", "x.pdf", "2027-01-02", "2026-12", 0),
         ("monthly", "Vonk", "x.pdf", "2026-11-03", "2026-11", 1),

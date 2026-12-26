@@ -27,6 +27,7 @@ from vonk.models import (
     Tak,
     VonkKind,
     VonkPost,
+    plausible_year,
 )
 
 WP_API_URL = "https://scoutstervant.be/wp-json/wp/v2"
@@ -238,6 +239,12 @@ def derive_period(
             continue
         if len(all_months) > 1:
             warnings.append(f"several months named in {source!r}; using the first")
+        if year is not None and not plausible_year(year, month, post_date):
+            wrong, year = year, _infer_year(month, post_date)
+            warnings.append(
+                f"year {wrong} in {source!r} does not fit post date {post_date:%Y-%m-%d}; "
+                f"using {year}"
+            )
         if year is None:
             year = _infer_year(month, post_date)
         return f"{year:04d}-{month:02d}", warnings

@@ -142,6 +142,15 @@ _MONTH_RE = re.compile(r"^(\d{4})-(0[1-9]|1[0-2])$")
 _SCOUT_YEAR_RE = re.compile(r"^(\d{4})-(\d{4})$")
 
 
+def plausible_year(year: int, month: int, posted: datetime) -> bool:
+    """Whether a year written in a file name or title fits the post date.
+
+    A vonk is posted around its own month. A month more than 6 before or 10 after the post is
+    a typo in the year: ``januari_jogi_2026.pdf`` was posted on 2026-12-20, so it means 2027.
+    """
+    return -6 <= (year - posted.year) * 12 + month - posted.month <= 10
+
+
 @dataclass(frozen=True, slots=True)
 class Scope:
     """The period a vonk covers: the unit of supersession, diffing and removal.

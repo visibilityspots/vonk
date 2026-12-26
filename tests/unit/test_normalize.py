@@ -196,6 +196,17 @@ def test_anchor_month_in_title_year_from_post_date():
     assert infer_anchor(p, Scope.monthly(Tak.JEEVEES, 2027, 1)) == Anchor(2027, 1, "filename")
 
 
+def test_wrong_year_in_filename_follows_the_post_date():
+    url = "https://x/januari_jogi_2026.pdf"
+    p = post(title="Vonk Januari", pdf_url=url, posted=datetime(2026, 12, 20), tak=Tak.JOGIS)
+    scope = Scope.monthly(Tak.JOGIS, 2027, 1)
+    w: list[str] = []
+    events = normalize([span("9 januari")], p, scope, w)
+    assert infer_anchor(p, scope) == Anchor(2027, 1, "filename")
+    assert events[0].date == date(2027, 1, 9)
+    assert w == []
+
+
 def test_post_date_anchor_when_no_month_anywhere():
     p = post(
         title="Vonk", pdf_url="https://x/Halloween-Document-1.pdf", posted=datetime(2026, 10, 5)
