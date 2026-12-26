@@ -25,6 +25,7 @@ from vonk.extract import (
     cross_check,
     date_led_lines,
     extract,
+    log_usage,
     occurs_verbatim,
     verify_spans,
 )
@@ -249,3 +250,22 @@ def test_empty_text_is_an_error_without_calling_the_api():
     with pytest.raises(ExtractionError, match="empty"):
         extract("  \n", "monthly", client=client)
     assert client.calls == []
+
+
+def test_log_usage_names_every_billing_class(caplog):
+    usage = SimpleNamespace(
+        input_tokens=10,
+        cache_creation_input_tokens=20,
+        cache_read_input_tokens=30,
+        output_tokens=40,
+    )
+    with caplog.at_level("INFO", logger="vonk.extract"):
+        log_usage(
+            SimpleNamespace(model="m", stop_reason="end_turn", usage=usage), "extract monthly"
+        )
+        log_usage(SimpleNamespace(), "no usage")  # a response without usage must not raise
+    assert caplog.messages[0] == (
+        "extract monthly: model=m stop_reason=end_turn"
+        " input=10 cache_write=20 cache_read=30 output=40"
+    )
+    assert len(caplog.messages) == 2

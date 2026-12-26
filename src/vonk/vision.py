@@ -32,7 +32,7 @@ from typing import Any
 import httpx
 
 from vonk.config import Settings
-from vonk.extract import FALLBACK_BETA, MODEL
+from vonk.extract import FALLBACK_BETA, MODEL, log_usage
 from vonk.ingest import ALLOWED_HOSTS, describe_http_error, host_guard
 from vonk.pdf import PdfError, download, render_pages, sha256_hex
 
@@ -65,7 +65,8 @@ VISION_VERSION_ENV = ("NOMAD_META_VISION_VERSION", "VISION_VERSION")
 RENDER_DPI = 150
 """Both reads use 150 dpi: a larger render runs a small GPU out of memory. The second read
 is a greyscale render, so the two runs are not one guess on the same pixels."""
-CLAUDE_MAX_TOKENS = 4096
+CLAUDE_MAX_TOKENS = 16000
+"""Thinking is on by default and counts toward this limit, so leave room above the transcript."""
 CLAUDE_MAX_EDGE = 1568
 """Long edge (px) of the images sent to Claude; larger renders are scaled down to fit."""
 
@@ -201,6 +202,7 @@ def claude_read_page(client: Any, png: bytes, *, model: str = MODEL) -> str:
         )
     except Exception as exc:  # anthropic.APIError and transport errors alike
         raise VisionError(f"Claude API call failed: {type(exc).__name__}: {exc}") from exc
+    log_usage(response, "vision page")
     stop = getattr(response, "stop_reason", None)
     if stop in ("refusal", "max_tokens"):
         raise VisionError(f"Claude stopped with stop_reason={stop!r}")

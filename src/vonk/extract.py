@@ -12,6 +12,7 @@ happens in ``vonk.normalize``. Only the PDF text is sent: child names never reac
 from __future__ import annotations
 
 import json
+import logging
 import re
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, replace
@@ -19,8 +20,10 @@ from typing import Any
 
 from vonk.models import ExtractedSpan, VonkKind
 
+log = logging.getLogger("vonk.extract")
+
 MODEL = "claude-sonnet-5-5"
-"""Latest Sonnet-class model (verified with the claude-api skill, 2026-10-10)."""
+"""Pinned model; a newer Sonnet may exist. A change needs a PROMPT_VERSION bump (below)."""
 
 PROMPT_VERSION = "2026-10-11.1"
 """Bump on any change to the prompts, schema or model: it keys the extraction cache."""
@@ -268,6 +271,21 @@ def parse_output(raw: str) -> list[ExtractedSpan]:
     return spans
 
 
+def log_usage(response: Any, what: str) -> None:
+    """Log the tokens of one Claude response by billing class, with its stop reason."""
+    usage = getattr(response, "usage", None)
+    log.info(
+        "%s: model=%s stop_reason=%s input=%s cache_write=%s cache_read=%s output=%s",
+        what,
+        getattr(response, "model", None),
+        getattr(response, "stop_reason", None),
+        getattr(usage, "input_tokens", None),
+        getattr(usage, "cache_creation_input_tokens", None),
+        getattr(usage, "cache_read_input_tokens", None),
+        getattr(usage, "output_tokens", None),
+    )
+
+
 def call_model(text: str, kind: VonkKind, client: Any, model: str = MODEL) -> list[ExtractedSpan]:
     """One structured-output request; returns the raw (unverified) spans."""
     prompt = JAARVONK_PROMPT if kind == "jaarvonk" else MONTHLY_PROMPT
@@ -283,6 +301,7 @@ def call_model(text: str, kind: VonkKind, client: Any, model: str = MODEL) -> li
         )
     except Exception as exc:  # anthropic.APIError and transport errors alike
         raise ExtractionError(f"Claude API call failed: {type(exc).__name__}: {exc}") from exc
+    log_usage(response, f"extract {kind}")
     stop = getattr(response, "stop_reason", None)
     if stop in ("refusal", "max_tokens"):
         raise ExtractionError(f"Claude stopped with stop_reason={stop!r}")
