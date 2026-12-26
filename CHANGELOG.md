@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.6] - 2026-12-26
+### :sparkles: New Features
+- [`ffb32a8`](https://github.com/visibilityspots/vonk/commit/ffb32a844dc5c35ab0a656ee42d1297b3da524c4) - **extract**: log the tokens of every Claude call *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+### :wrench: Chores
+- [`1b84356`](https://github.com/visibilityspots/vonk/commit/1b84356f9cfbbbebc6e5c24abfe2468c9319fb91) - **release**: 0.3.6 *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v0.3.5] - 2026-12-26
 ### :bug: Bug Fixes
 - [`6ad26fa`](https://github.com/visibilityspots/vonk/commit/6ad26fafeb2ab07441bb8ff9df2127bf2921847a) - **ingest**: ignore a year in the file name that does not fit the post date *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -184,3 +192,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.3.2]: https://github.com/visibilityspots/vonk/compare/v0.3.1...v0.3.2
 [v0.3.4]: https://github.com/visibilityspots/vonk/compare/v0.3.3...v0.3.4
 [v0.3.5]: https://github.com/visibilityspots/vonk/compare/v0.3.4...v0.3.5
+[v0.3.6]: https://github.com/visibilityspots/vonk/compare/v0.3.5...v0.3.6
