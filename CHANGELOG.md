@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.5] - 2026-12-26
+### :bug: Bug Fixes
+- [`6ad26fa`](https://github.com/visibilityspots/vonk/commit/6ad26fafeb2ab07441bb8ff9df2127bf2921847a) - **ingest**: ignore a year in the file name that does not fit the post date *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+### :wrench: Chores
+- [`50a5d4f`](https://github.com/visibilityspots/vonk/commit/50a5d4f816433c8bbfa7e0e890f5e4f11417752b) - **deps-dev**: bump ruff from 0.17.7 to 0.17.8 *(PR [#35](https://github.com/visibilityspots/vonk/pull/35) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`86c2924`](https://github.com/visibilityspots/vonk/commit/86c29240aa88d35551df60e98a85e108f5107aff) - **deps**: bump starlette from 1.10.0 to 1.11.2 *(PR [#34](https://github.com/visibilityspots/vonk/pull/34) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`147748b`](https://github.com/visibilityspots/vonk/commit/147748b5bfdc66846fa7f2fe8fa4260370488c57) - **deps**: bump prometheus-client from 0.26.0 to 0.27.0 *(PR [#33](https://github.com/visibilityspots/vonk/pull/33) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`5df173e`](https://github.com/visibilityspots/vonk/commit/5df173e1bd362d546271293f09386b9d0ceb9653) - **deps**: bump uvicorn from 0.56.0 to 0.58.0 *(PR [#37](https://github.com/visibilityspots/vonk/pull/37) by [@dependabot[bot]](https://github.com/apps/dependabot))*
+- [`d9327d1`](https://github.com/visibilityspots/vonk/commit/d9327d16b8cdc4c20b796f7c90bb09c952a79294) - **release**: 0.3.5 *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v0.3.4] - 2026-12-23
 ### :wrench: Chores
 - [`0e947cb`](https://github.com/visibilityspots/vonk/commit/0e947cb959637ddaf4dada94e5eadf85c20beb33) - **deps**: bump httpx from 0.28.1 to 0.29.0 *(PR [#25](https://github.com/visibilityspots/vonk/pull/25) by [@dependabot[bot]](https://github.com/apps/dependabot))*
@@ -171,3 +183,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.3.1]: https://github.com/visibilityspots/vonk/compare/v0.3.0...v0.3.1
 [v0.3.2]: https://github.com/visibilityspots/vonk/compare/v0.3.1...v0.3.2
 [v0.3.4]: https://github.com/visibilityspots/vonk/compare/v0.3.3...v0.3.4
+[v0.3.5]: https://github.com/visibilityspots/vonk/compare/v0.3.4...v0.3.5
