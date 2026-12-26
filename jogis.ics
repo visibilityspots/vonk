@@ -379,6 +379,68 @@ X-VONK-DATE:2026-12-25
 X-VONK-SCOPE:groep:2026-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scouts Jogi's - Wellness
+DTSTART;TZID=Europe/Brussels:20270109T190000
+DTEND;TZID=Europe/Brussels:20270109T210000
+DTSTAMP:20261226T113429Z
+UID:vonk-acd26c743bea8ac790ea7ce8@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:kom lekker genieten van een avondje welness!!\nhttps://scoutst
+ ervant.be/wp-content/uploads/2026/12/januari_jogi_2026.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.
+ pdf
+X-VONK-DATE:2027-01-09
+X-VONK-SCOPE:jogis:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jogi's - Museumspel
+DTSTART;TZID=Europe/Brussels:20270115T190000
+DTEND;TZID=Europe/Brussels:20270115T210000
+DTSTAMP:20261226T113429Z
+UID:vonk-a9be82e02ba6a7e5dd9c4186@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:vandaag toveren we de scouts om in een museum voor het museum 
+ spel\nhttps://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_202
+ 6.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.
+ pdf
+X-VONK-DATE:2027-01-15
+X-VONK-SCOPE:jogis:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jogi's - Caloriedag
+DTSTART;TZID=Europe/Brussels:20270123T140000
+DTEND;TZID=Europe/Brussels:20270123T163000
+DTSTAMP:20261226T113429Z
+UID:vonk-24b0b42524345f924f76ae7d@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:laat zien hoeveel jullie kunnen eten op de caloriedag\nhttps:/
+ /scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.pdf
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.
+ pdf
+X-VONK-DATE:2027-01-23
+X-VONK-SCOPE:jogis:2027-01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scouts Jogi's - Quiztijd
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T163000
+DTSTAMP:20261226T113429Z
+UID:vonk-9ead8793f14a15bffefff850@feed.vonk.visibilityspots
+SEQUENCE:0
+DESCRIPTION:warm jullie hersenen al maar op want vandaag is het quiztijd!!
+ \nhttps://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.pd
+ f
+LOCATION:Scoutslokalen Tervant
+URL:https://scoutstervant.be/wp-content/uploads/2026/12/januari_jogi_2026.
+ pdf
+X-VONK-DATE:2027-01-30
+X-VONK-SCOPE:jogis:2027-01
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Scouts - Eetdag Akaba
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
