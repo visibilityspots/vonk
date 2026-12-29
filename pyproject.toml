@@ -10,7 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "httpx==0.29.0",
     "icalendar==7.3.3",
-    "anthropic==2.23.0",
+    "anthropic==2.25.0",
     "starlette==1.11.2",
     "uvicorn==0.58.0",
     "prometheus-client==0.27.0",
